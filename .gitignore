@@ -1,0 +1,48 @@
+﻿# Environnement Python
+.venv/
+venv/
+env/
+
+# Fichiers Python temporaires
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Tests et couverture
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Compilation et distribution
+build/
+dist/
+*.spec.bak
+
+# Bases de données et sauvegardes
+*.db
+*.sqlite
+*.sqlite3
+sauvegardes/
+backups/
+
+# Secrets et configurations privées
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.p12
+*.pfx
+secrets.json
+
+# Journaux
+*.log
+logs/
+
+# Fichiers temporaires Windows
+Thumbs.db
+Desktop.ini
+
+# Fichiers temporaires éditeurs
+.vscode/
+.idea/
